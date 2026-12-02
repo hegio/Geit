@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:40:34Z",
+  "updated": "2026-12-02T10:13:40Z",
   "mode": "auto",
   "safety": "AI 只生成分类建议和错误解释；不参与失效判定、不修改 merged.m3u、不写入 removable.json、不接收含凭据的完整 URL。",
   "inputs": {
@@ -21,7 +21,7 @@
   },
   "status": "unavailable",
   "errors": [
-    "cloud: The read operation timed out",
-    "local-strata: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+    "cloud: HTTP Error 402: Payment Required",
+    "local-strata: HTTP Error 502: Bad Gateway"
   ]
 }
