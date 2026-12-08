@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T01:41:48Z",
+  "updated": "2026-12-08T23:24:45Z",
   "policy": {
     "fail_streak_limit": 3,
     "scope": "仅统计 geit-fish 中的 live 直播源；频道抽样轮转，不参与计数",
@@ -12,11 +12,21 @@
   "summary": {
     "flagged": 0,
     "pending": 0,
-    "clean": 11
+    "clean": 12
   },
   "removable": [],
   "pending": [],
   "streaks": [
+    {
+      "url": "http://8.137.121.66:20241",
+      "name": "🍿咪咕TV直播",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg",
+      "count": 0,
+      "history": [],
+      "removable": false,
+      "failure_class": "",
+      "host": "8.137.121.66"
+    },
     {
       "url": "https://iptv.445569.xyz/live.m3u",
       "name": "👖裤佬IPTV直播",

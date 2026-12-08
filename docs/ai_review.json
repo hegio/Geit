@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-08T01:41:53Z",
+  "updated": "2026-12-08T23:24:51Z",
   "mode": "auto",
   "safety": "AI 只生成分类建议和错误解释；不参与失效判定、不修改 merged.m3u、不写入 removable.json、不接收含凭据的完整 URL。",
   "inputs": {
-    "pending_channels": 40,
+    "pending_channels": 70,
     "failure_clusters": 30,
     "removable": {
       "flagged": 0,
@@ -22,6 +22,6 @@
   "status": "unavailable",
   "errors": [
     "cloud: HTTP Error 402: Payment Required",
-    "local-strata: HTTP Error 502: Bad Gateway"
+    "local-strata: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
   ]
 }
