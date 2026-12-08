@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:49:17Z",
+  "updated": "2026-12-08T01:41:52Z",
   "policy": {
     "scope": "从 merged.m3u 剔除的单个频道 URL；直播大类从不自动剔除",
     "remove_limit": 3,
@@ -8,249 +8,1299 @@
     "recovery": "恢复为 probe_ok 后自动从本清单移除并重新录入 merged.m3u"
   },
   "summary": {
-    "removed_total": 167,
-    "removed_this_run": 168,
-    "recovered_this_run": 17,
+    "removed_total": 191,
+    "removed_this_run": 192,
+    "recovered_this_run": 68,
     "hosts": 65
   },
   "channels": [
     {
-      "name": "重庆卫视",
-      "url": "http://xch819.cn:7788/738910914",
-      "category": "卫视频道",
-      "host": "xch819.cn",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 3,
-      "removed_at": "2026-12-06T19:49:17Z",
-      "last_checked": "2026-12-06T19:44:34Z"
-    },
-    {
-      "name": "華視教育體育文化",
-      "url": "http://74.91.26.218:82/live/ctsjy.m3u8",
-      "category": "体育频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 3,
-      "removed_at": "2026-12-06T19:49:17Z",
-      "last_checked": "2026-12-06T19:44:29Z"
-    },
-    {
-      "name": "用青春去旅行",
-      "url": "https://live.ottiptv.cc/douyu/9629423",
-      "category": "影视轮播",
-      "host": "live.ottiptv.cc",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=video/x-flv；重定向 1 次",
-      "decisive_failures": 3,
-      "removed_at": "2026-12-06T19:49:17Z",
-      "last_checked": "2026-12-06T19:44:27Z"
-    },
-    {
-      "name": "海峡卫视",
-      "url": "https://tv.zhuhongxuan.cn/849119120",
-      "category": "卫视频道",
-      "host": "tv.zhuhongxuan.cn",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 3,
-      "removed_at": "2026-12-06T19:49:17Z",
-      "last_checked": "2026-12-06T19:44:43Z"
-    },
-    {
-      "name": "民視第一台",
-      "url": "http://74.91.26.218:82/live/ftvdy.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 3,
-      "removed_at": "2026-12-06T19:49:17Z",
-      "last_checked": "2026-12-06T19:44:29Z"
-    },
-    {
-      "name": "廣東體育台",
-      "url": "http://74.91.26.218:82/live/gdty.m3u8",
-      "category": "地方频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 3,
-      "removed_at": "2026-12-06T19:49:17Z",
-      "last_checked": "2026-12-06T19:44:28Z"
-    },
-    {
-      "name": "吸奇侠",
-      "url": "https://live.ottiptv.cc/douyu/8986636",
-      "category": "影视轮播",
-      "host": "live.ottiptv.cc",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=video/x-flv；重定向 1 次",
-      "decisive_failures": 3,
-      "removed_at": "2026-12-06T19:49:17Z",
-      "last_checked": "2026-12-06T19:44:34Z"
-    },
-    {
-      "name": "CHC动作电影",
-      "url": "https://tv.zhuhongxuan.cn/644368714",
+      "name": "靖天映画",
+      "url": "https://cdn12.178.indevs.in/163189/jtyh",
       "category": "影视少儿",
-      "host": "tv.zhuhongxuan.cn",
+      "host": "cdn12.178.indevs.in",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/plain；重定向 0 次",
+      "decisive_failures": 10,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:36:40Z"
+    },
+    {
+      "name": "青海卫视",
+      "url": "http://sagrad.org:8181/3m1080p/qhws.m3u8",
+      "category": "卫视频道",
+      "host": "sagrad.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:35:27Z"
+    },
+    {
+      "name": "金鹰卡通",
+      "url": "http://sagrad.org:8181/3m1080p/hnjykt.m3u8",
+      "category": "影视少儿",
+      "host": "sagrad.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 9,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:31:01Z"
+    },
+    {
+      "name": "重温经典",
+      "url": "http://38.75.136.137:98/gsl/dsdqbv/cwjdhd.m3u8",
+      "category": "影视少儿",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:07Z"
+    },
+    {
+      "name": "重庆卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cqwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "采昌影剧台",
+      "url": "https://cdn12.178.indevs.in/163189/ccyj",
+      "category": "影视少儿",
+      "host": "cdn12.178.indevs.in",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/plain；重定向 0 次",
+      "decisive_failures": 7,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:36:18Z"
+    },
+    {
+      "name": "郭云神奇",
+      "url": "https://live.ottiptv.cc/douyu/8694831",
+      "category": "影视轮播",
+      "host": "live.ottiptv.cc",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=video/x-flv；重定向 1 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:39Z"
+    },
+    {
+      "name": "辽宁卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/lnwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "西藏卫视",
+      "url": "http://sagrad.org:8181/3m1080p/xzws.m3u8",
+      "category": "卫视频道",
+      "host": "sagrad.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 5,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:25:14Z"
+    },
+    {
+      "name": "湖南卫视4K超高清",
+      "url": "http://nn.7x9d.cn/91tv1.php?e=hnws4k",
+      "category": "卫视频道",
+      "host": "nn.7x9d.cn",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
+      "decisive_failures": 5,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T00:56:54Z"
+    },
+    {
+      "name": "湖南卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/hnwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "湖北综合",
+      "url": "http://107.150.60.122/live/hbzh.m3u8",
+      "category": "地方频道",
+      "host": "107.150.60.122",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:36Z"
+    },
+    {
+      "name": "湖北经视",
+      "url": "http://107.150.60.122/live/hbjs.m3u8",
+      "category": "地方频道",
+      "host": "107.150.60.122",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:36Z"
+    },
+    {
+      "name": "湖北生活",
+      "url": "http://107.150.60.122/live/hbty.m3u8",
+      "category": "地方频道",
+      "host": "107.150.60.122",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:37Z"
+    },
+    {
+      "name": "湖北教育",
+      "url": "http://107.150.60.122/live/hbjy.m3u8",
+      "category": "地方频道",
+      "host": "107.150.60.122",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:36Z"
+    },
+    {
+      "name": "湖北教育",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/hbjy.m3u8",
+      "category": "地方频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:09:27Z"
+    },
+    {
+      "name": "湖北影视",
+      "url": "http://107.150.60.122/live/hbys.m3u8",
+      "category": "地方频道",
+      "host": "107.150.60.122",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:37Z"
+    },
+    {
+      "name": "湖北卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/hbwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "深圳卫视4K超高清",
+      "url": "http://nn.7x9d.cn/91tv1.php?e=szws4k",
+      "category": "卫视频道",
+      "host": "nn.7x9d.cn",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
+      "decisive_failures": 5,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T00:56:52Z"
+    },
+    {
+      "name": "浙江卫视4K超高清",
+      "url": "http://nn.7x9d.cn/91tv1.php?e=zjws4k",
+      "category": "卫视频道",
+      "host": "nn.7x9d.cn",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
+      "decisive_failures": 5,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T00:56:54Z"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/zjwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "没",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/gdwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "没",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/szwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "没",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/xmwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "江苏卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/jswshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "新疆卫视",
+      "url": "http://sagrad.org:8181/3m1080p/xjws.m3u8",
+      "category": "卫视频道",
+      "host": "sagrad.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 9,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:31:01Z"
+    },
+    {
+      "name": "户外老曹",
+      "url": "https://live.ottiptv.cc/douyu/9957389",
+      "category": "影视轮播",
+      "host": "live.ottiptv.cc",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=video/x-flv；重定向 1 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:42Z"
+    },
+    {
+      "name": "影迷数位电影台",
+      "url": "https://cdn12.178.indevs.in/163189/ymswdyt",
+      "category": "影视少儿",
+      "host": "cdn12.178.indevs.in",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/plain；重定向 0 次",
+      "decisive_failures": 5,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:35:43Z"
+    },
+    {
+      "name": "延边卫视",
+      "url": "http://sagrad.org:8181/3m1080p/ybws.m3u8",
+      "category": "卫视频道",
+      "host": "sagrad.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 17,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:31:01Z"
+    },
+    {
+      "name": "广西卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/gxwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "广东卫视4K超高清",
+      "url": "http://nn.7x9d.cn/91tv1.php?e=gdws4k",
+      "category": "卫视频道",
+      "host": "nn.7x9d.cn",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
+      "decisive_failures": 5,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T00:56:50Z"
+    },
+    {
+      "name": "山东卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/sdwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "http://sagrad.org:8181/3m1080p/nxws.m3u8",
+      "category": "卫视频道",
+      "host": "sagrad.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 14,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:31:01Z"
+    },
+    {
+      "name": "天津卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/tjwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "只想中奖噢",
+      "url": "https://live.ottiptv.cc/douyu/8357389",
+      "category": "影视轮播",
+      "host": "live.ottiptv.cc",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 2 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:33Z"
+    },
+    {
+      "name": "厦门卫视",
+      "url": "http://sagrad.org:8181/3m1080p/xmws.m3u8",
+      "category": "卫视频道",
+      "host": "sagrad.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 14,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:31:01Z"
+    },
+    {
+      "name": "北京卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/bjwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "动漫唯美風",
+      "url": "https://live.ottiptv.cc/douyu/8912038",
+      "category": "影视少儿",
+      "host": "live.ottiptv.cc",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 1 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:33Z"
+    },
+    {
+      "name": "内蒙古卫视",
+      "url": "http://sagrad.org:8181/3m1080p/nmgws.m3u8",
+      "category": "卫视频道",
+      "host": "sagrad.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 5,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:25:13Z"
+    },
+    {
+      "name": "公视戏剧",
+      "url": "https://cdn12.178.indevs.in/163189/gsxj",
+      "category": "港澳台",
+      "host": "cdn12.178.indevs.in",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/plain；重定向 0 次",
+      "decisive_failures": 4,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:54Z"
+    },
+    {
+      "name": "中天新闻",
+      "url": "http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv",
+      "category": "港澳台",
+      "host": "128.14.206.166",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=video/x-flv；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:34Z"
+    },
+    {
+      "name": "东方卫视4K超高清",
+      "url": "http://nn.7x9d.cn/91tv1.php?e=dfws4k",
+      "category": "卫视频道",
+      "host": "nn.7x9d.cn",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
+      "decisive_failures": 5,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T00:56:54Z"
+    },
+    {
+      "name": "东方卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/dfwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "东南卫视",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/dnwshd.m3u8",
+      "category": "卫视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "上视东方影视",
+      "url": "http://175.24.134.198:1234/617290047",
+      "category": "影视少儿",
+      "host": "175.24.134.198",
       "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
       "source_line": 3,
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
       "decisive_failures": 3,
-      "removed_at": "2026-12-06T19:49:17Z",
-      "last_checked": "2026-12-06T19:45:25Z"
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T00:56:37Z"
     },
     {
-      "name": "重庆卫视",
-      "url": "http://175.24.134.198:1234/738910914",
+      "name": "三沙卫视",
+      "url": "http://sagrad.org:8181/3m1080p/ssws.m3u8",
       "category": "卫视频道",
-      "host": "175.24.134.198",
+      "host": "sagrad.org",
       "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
       "source_line": 3,
       "failure_class": "hard",
       "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 7,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:39Z"
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 14,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:31:01Z"
     },
     {
-      "name": "海峡卫视",
-      "url": "http://175.24.134.198:1234/849119120",
-      "category": "卫视频道",
-      "host": "175.24.134.198",
+      "name": "cctv9",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv9hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
       "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
       "source_line": 3,
       "failure_class": "hard",
       "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:56Z"
+    },
+    {
+      "name": "cctv9",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/nmgwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:59Z"
+    },
+    {
+      "name": "cctv9",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/sxwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "cctv8",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv8hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:56Z"
+    },
+    {
+      "name": "cctv7",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv7hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:56Z"
+    },
+    {
+      "name": "cctv7",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/sswshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:59Z"
+    },
+    {
+      "name": "cctv6",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv6hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:56Z"
+    },
+    {
+      "name": "cctv6",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/hinwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:59Z"
+    },
+    {
+      "name": "cctv5",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv5hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:56Z"
+    },
+    {
+      "name": "cctv5",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/jlwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv5",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/xjwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:59Z"
+    },
+    {
+      "name": "cctv4",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv4hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:56Z"
+    },
+    {
+      "name": "cctv4",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/hljwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv4",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/ynwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:59Z"
+    },
+    {
+      "name": "cctv3",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv3hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:56Z"
+    },
+    {
+      "name": "cctv3",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/scwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:59Z"
+    },
+    {
+      "name": "cctv2",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv2hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:12Z"
+    },
+    {
+      "name": "cctv2",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/gzwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "cctv17",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv17hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv17",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/fhzwhd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:24:00Z"
+    },
+    {
+      "name": "cctv16",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv16hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv16",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/chcjtyyhd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:24:00Z"
+    },
+    {
+      "name": "cctv15",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv15hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv15",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/chcymdyhd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:24:00Z"
+    },
+    {
+      "name": "cctv15",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/jxwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "cctv14",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv14hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv14",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/chcdzdyhd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:24:00Z"
+    },
+    {
+      "name": "cctv14",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/hunwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "cctv13",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv13hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv13",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/hubwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "cctv13",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/ybwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:24:00Z"
+    },
+    {
+      "name": "cctv12",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv12hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv12",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/xzwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:24:00Z"
+    },
+    {
+      "name": "cctv11",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/ahwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "cctv11",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv11hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv11",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/qhwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:24:00Z"
+    },
+    {
+      "name": "cctv10",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv10hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 20,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:57Z"
+    },
+    {
+      "name": "cctv10",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/nxwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:24:00Z"
+    },
+    {
+      "name": "cctv10",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/snwshd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:58Z"
+    },
+    {
+      "name": "cctv1",
+      "url": "http://38.75.136.137:98/gslb/dsdqca/cctv1hd.m3u8",
+      "category": "央视频道",
+      "host": "38.75.136.137",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
+      "decisive_failures": 21,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:23:12Z"
+    },
+    {
+      "name": "amc电影台",
+      "url": "https://cdn12.178.indevs.in/163189/amc",
+      "category": "影视少儿",
+      "host": "cdn12.178.indevs.in",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/plain；重定向 0 次",
+      "decisive_failures": 6,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:35:42Z"
+    },
+    {
+      "name": "a5dmin",
+      "url": "https://live.ottiptv.cc/douyu/1102973",
+      "category": "影视轮播",
+      "host": "live.ottiptv.cc",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=video/x-flv；重定向 1 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:37Z"
+    },
+    {
+      "name": "TVB plus备",
+      "url": "https://vdm6-hw.nbgdsygs.com/live/h6-2.flv",
+      "category": "港澳台",
+      "host": "vdm6-hw.nbgdsygs.com",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 404,
+      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:34:45Z"
+    },
+    {
+      "name": "THE WEATHER CHANNEL",
+      "url": "https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/3.m3u8",
+      "category": "海外频道",
+      "host": "twcprod-live.twc-tv.com",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
+      "decisive_failures": 3,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:35:28Z"
+    },
+    {
+      "name": "CinemaWorld",
+      "url": "https://cdn12.178.indevs.in/163189/cinemaworld",
+      "category": "影视少儿",
+      "host": "cdn12.178.indevs.in",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
+      "failure_class": "hard",
+      "http_status": 200,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/plain；重定向 0 次",
       "decisive_failures": 8,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:39Z"
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:36:38Z"
     },
     {
-      "name": "河南卫视D",
-      "url": "http://104.152.209.49:8181/720p/haws.m3u8",
-      "category": "卫视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
+      "name": "CGTN俄语",
+      "url": "https://0472.org/hls/cgtne.m3u8",
+      "category": "央视频道",
+      "host": "0472.org",
+      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
+      "source_line": 3,
       "failure_class": "hard",
       "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 11,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:39Z"
-    },
-    {
-      "name": "江苏卫视D",
-      "url": "http://104.152.209.49:8181/720p/jsws.m3u8",
-      "category": "卫视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:39Z"
-    },
-    {
-      "name": "广东卫视D",
-      "url": "http://104.152.209.49:8181/720p/gdws.m3u8",
-      "category": "卫视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:40Z"
-    },
-    {
-      "name": "安徽卫视D",
-      "url": "http://104.152.209.49:8181/720p/ahws.m3u8",
-      "category": "卫视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:40Z"
-    },
-    {
-      "name": "天津卫视D",
-      "url": "http://104.152.209.49:8181/720p/tjws.m3u8",
-      "category": "卫视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:40Z"
-    },
-    {
-      "name": "北京卫视D",
-      "url": "http://104.152.209.49:8181/720p/bjws.m3u8",
-      "category": "卫视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:40Z"
-    },
-    {
-      "name": "东方卫视D",
-      "url": "http://104.152.209.49:8181/720p/dfws.m3u8",
-      "category": "卫视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:40Z"
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
+      "decisive_failures": 15,
+      "removed_at": "2026-12-08T01:41:52Z",
+      "last_checked": "2026-12-08T01:36:44Z"
     },
     {
       "name": "TBS",
@@ -262,37 +1312,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 17,
+      "decisive_failures": 18,
       "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:41Z"
-    },
-    {
-      "name": "SUDAN TV",
-      "url": "http://162.212.178.70:4842/bysid/803,239.108.3.35:49152",
-      "category": "海外频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 4,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:41Z"
-    },
-    {
-      "name": "OMAN TV HD",
-      "url": "http://162.212.178.70:4842/bysid/802,239.108.3.34:49152",
-      "category": "海外频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 4,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:41Z"
+      "last_checked": "2026-12-08T01:36:26Z"
     },
     {
       "name": "LIFETIME",
@@ -304,177 +1326,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 17,
+      "decisive_failures": 18,
       "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:41Z"
-    },
-    {
-      "name": "KUWAIT TV1 (Delay 7/8h)",
-      "url": "http://162.212.178.70:4842/bysid/815,239.108.3.47:49152",
-      "category": "海外频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 4,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:42Z"
-    },
-    {
-      "name": "KTV AL AKHBAR (Delay 7/8h)",
-      "url": "http://162.212.178.70:4842/bysid/816,239.108.3.48:49152",
-      "category": "海外频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 4,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:43Z"
-    },
-    {
-      "name": "JORDAN TV",
-      "url": "http://162.212.178.70:4842/bysid/812,239.108.3.44:49152",
-      "category": "海外频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 4,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:43Z"
-    },
-    {
-      "name": "CCTV-风云音乐D",
-      "url": "http://104.152.209.49:8181/720p/fyyy.m3u8",
-      "category": "央视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:44Z"
-    },
-    {
-      "name": "CCTV-风云足球D",
-      "url": "http://104.152.209.49:8181/720p/fyzq.m3u8",
-      "category": "央视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 12,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:45Z"
-    },
-    {
-      "name": "CCTV-风云剧场D",
-      "url": "http://104.152.209.49:8181/720p/fyjc.m3u8",
-      "category": "央视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:45Z"
-    },
-    {
-      "name": "CCTV-怀旧剧场D",
-      "url": "http://104.152.209.49:8181/720p/hjjc.m3u8",
-      "category": "央视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 11,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:45Z"
-    },
-    {
-      "name": "CCTV-女性时尚D",
-      "url": "http://104.152.209.49:8181/720p/nxss.m3u8",
-      "category": "央视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:46Z"
-    },
-    {
-      "name": "CCTV-央视台球D",
-      "url": "http://104.152.209.49:8181/720p/ystq.m3u8",
-      "category": "央视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:46Z"
-    },
-    {
-      "name": "CCTV-兵器科技D",
-      "url": "http://104.152.209.49:8181/720p/gfjs.m3u8",
-      "category": "央视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 11,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:46Z"
-    },
-    {
-      "name": "CCTV-世界地理D",
-      "url": "http://104.152.209.49:8181/720p/sjdl.m3u8",
-      "category": "央视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 10,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:46Z"
-    },
-    {
-      "name": "CANAL ALGERIE",
-      "url": "http://162.212.178.70:4842/bysid/808,239.108.3.40:49152",
-      "category": "海外频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 4,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:47Z"
+      "last_checked": "2026-12-08T01:36:26Z"
     },
     {
       "name": "BBC TWO",
@@ -486,9 +1340,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 17,
+      "decisive_failures": 18,
       "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:47Z"
+      "last_checked": "2026-12-08T01:36:34Z"
     },
     {
       "name": "BBC ONE",
@@ -500,23 +1354,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 17,
+      "decisive_failures": 18,
       "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:47Z"
-    },
-    {
-      "name": "AL EKHBARIYA",
-      "url": "http://162.212.178.70:4842/bysid/805,239.108.3.37:49152",
-      "category": "海外频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 4,
-      "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:47Z"
+      "last_checked": "2026-12-08T01:36:34Z"
     },
     {
       "name": "ABC",
@@ -528,37 +1368,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 17,
+      "decisive_failures": 18,
       "removed_at": "2026-12-05T20:44:51Z",
-      "last_checked": "2026-12-06T19:47:47Z"
-    },
-    {
-      "name": "華視新聞資訊",
-      "url": "http://74.91.26.218:82/live/ctsnews.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:49Z"
-    },
-    {
-      "name": "民視新聞台",
-      "url": "http://74.91.26.218:82/live/ftvnews.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:49Z"
+      "last_checked": "2026-12-08T01:36:34Z"
     },
     {
       "name": "新疆汉语影视",
@@ -570,177 +1382,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 5,
+      "decisive_failures": 6,
       "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:51Z"
-    },
-    {
-      "name": "山东卫视D",
-      "url": "http://104.152.209.49:8181/720p/sdws.m3u8",
-      "category": "卫视频道",
-      "host": "104.152.209.49",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:51Z"
-    },
-    {
-      "name": "小公視",
-      "url": "http://74.91.26.218:82/live/ptsse.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:52Z"
-    },
-    {
-      "name": "台視綜合",
-      "url": "http://74.91.26.218:82/live/ttvzh.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:52Z"
-    },
-    {
-      "name": "博斯魅力",
-      "url": "http://74.91.26.218:82/live/bsml.m3u8",
-      "category": "体育频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:53Z"
-    },
-    {
-      "name": "博斯高球2",
-      "url": "http://74.91.26.218:82/live/bsgq2.m3u8",
-      "category": "体育频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:53Z"
-    },
-    {
-      "name": "博斯高球1",
-      "url": "http://74.91.26.218:82/live/bsgq1.m3u8",
-      "category": "体育频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:53Z"
-    },
-    {
-      "name": "博斯網球",
-      "url": "http://74.91.26.218:82/live/bswq.m3u8",
-      "category": "体育频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:53Z"
-    },
-    {
-      "name": "公視",
-      "url": "http://74.91.26.218:82/live/pts.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:53Z"
-    },
-    {
-      "name": "中視菁採",
-      "url": "http://74.91.26.218:82/live/ctvjc.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:53Z"
-    },
-    {
-      "name": "中視經典",
-      "url": "http://74.91.26.218:82/live/ctvjd.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:54Z"
-    },
-    {
-      "name": "中視",
-      "url": "http://74.91.26.218:82/live/ctv.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:54Z"
-    },
-    {
-      "name": "TVBS新聞台",
-      "url": "http://74.91.26.218:82/live/tvbsxw.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:55Z"
+      "last_checked": "2026-12-08T01:36:36Z"
     },
     {
       "name": "DELUXEMUSICDE",
@@ -752,9 +1396,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 5,
+      "decisive_failures": 6,
       "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:56Z"
+      "last_checked": "2026-12-08T01:36:39Z"
     },
     {
       "name": "CGTN法语",
@@ -766,37 +1410,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 11,
+      "decisive_failures": 12,
       "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:56Z"
-    },
-    {
-      "name": "CCTV-4K超高清",
-      "url": "http://173.208.212.130:8181/720p/cctv4k.m3u8",
-      "category": "央视频道",
-      "host": "173.208.212.130",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 5,
-      "removed_at": "2026-12-05T05:43:33Z",
-      "last_checked": "2026-12-06T19:47:57Z"
-    },
-    {
-      "name": "台視財經",
-      "url": "http://74.91.26.218:82/live/ttvcj.m3u8",
-      "category": "港澳台",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 6,
-      "removed_at": "2026-12-04T12:36:59Z",
-      "last_checked": "2026-12-06T19:47:57Z"
+      "last_checked": "2026-12-08T01:36:39Z"
     },
     {
       "name": "NOW新闻台",
@@ -808,9 +1424,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 6,
+      "decisive_failures": 7,
       "removed_at": "2026-12-04T12:36:59Z",
-      "last_checked": "2026-12-06T19:48:00Z"
+      "last_checked": "2026-12-08T01:36:39Z"
     },
     {
       "name": "翡翠台4K(字幕)",
@@ -822,9 +1438,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 8,
+      "decisive_failures": 9,
       "removed_at": "2026-12-03T14:57:38Z",
-      "last_checked": "2026-12-06T19:48:01Z"
+      "last_checked": "2026-12-08T01:36:40Z"
     },
     {
       "name": "愛爾達體育3台",
@@ -836,9 +1452,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 7,
+      "decisive_failures": 8,
       "removed_at": "2026-12-03T14:57:38Z",
-      "last_checked": "2026-12-06T19:48:01Z"
+      "last_checked": "2026-12-08T01:36:41Z"
     },
     {
       "name": "愛爾達體育2台",
@@ -850,9 +1466,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 7,
+      "decisive_failures": 8,
       "removed_at": "2026-12-03T14:57:38Z",
-      "last_checked": "2026-12-06T19:48:02Z"
+      "last_checked": "2026-12-08T01:36:41Z"
     },
     {
       "name": "愛爾達體育1台",
@@ -864,65 +1480,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 7,
-      "removed_at": "2026-12-03T14:57:38Z",
-      "last_checked": "2026-12-06T19:48:03Z"
-    },
-    {
-      "name": "CCTV5體育",
-      "url": "http://74.91.26.218:82/live/cctv5hd.m3u8",
-      "category": "央视频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 11,
-      "removed_at": "2026-12-03T14:57:38Z",
-      "last_checked": "2026-12-06T19:48:03Z"
-    },
-    {
-      "name": "CCTV5+體育賽事",
-      "url": "http://74.91.26.218:82/live/cctv5p.m3u8",
-      "category": "央视频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 11,
-      "removed_at": "2026-12-03T14:57:38Z",
-      "last_checked": "2026-12-06T19:48:03Z"
-    },
-    {
-      "name": "CCTV16奧利匹克",
-      "url": "http://74.91.26.218:82/live/cctv16hd.m3u8",
-      "category": "央视频道",
-      "host": "74.91.26.218",
-      "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
-      "source_line": 5,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 11,
-      "removed_at": "2026-12-03T14:57:38Z",
-      "last_checked": "2026-12-06T19:48:03Z"
-    },
-    {
-      "name": "湖北生活",
-      "url": "http://192.151.150.154/live/hbty.m3u8",
-      "category": "地方频道",
-      "host": "192.151.150.154",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
       "decisive_failures": 8,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:04Z"
+      "removed_at": "2026-12-03T14:57:38Z",
+      "last_checked": "2026-12-08T01:36:41Z"
     },
     {
       "name": "周星驰影院",
@@ -934,9 +1494,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 8,
+      "decisive_failures": 9,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:04Z"
+      "last_checked": "2026-12-08T01:36:42Z"
     },
     {
       "name": "tvOKEY",
@@ -948,9 +1508,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 23,
+      "decisive_failures": 24,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:04Z"
+      "last_checked": "2026-12-08T01:36:42Z"
     },
     {
       "name": "tv6",
@@ -962,9 +1522,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 23,
+      "decisive_failures": 24,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:04Z"
+      "last_checked": "2026-12-08T01:36:42Z"
     },
     {
       "name": "tV 6",
@@ -976,9 +1536,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 23,
+      "decisive_failures": 24,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:04Z"
+      "last_checked": "2026-12-08T01:36:42Z"
     },
     {
       "name": "Sukan RTM",
@@ -990,9 +1550,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 23,
+      "decisive_failures": 24,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:05Z"
+      "last_checked": "2026-12-08T01:36:42Z"
     },
     {
       "name": "Salam Baitullah 2026",
@@ -1004,23 +1564,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 23,
+      "decisive_failures": 24,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:05Z"
-    },
-    {
-      "name": "STARZ_CINEMA",
-      "url": "http://23.237.104.106:8080/USA_STARZ_CINEMA/tracks-v1a1/mono.m3u8",
-      "category": "影视少儿",
-      "host": "23.237.104.106",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:06Z"
+      "last_checked": "2026-12-08T01:36:42Z"
     },
     {
       "name": "RTM World",
@@ -1032,65 +1578,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 23,
+      "decisive_failures": 24,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:06Z"
-    },
-    {
-      "name": "Nickelodeon",
-      "url": "http://23.237.104.106:8080/USA_NICKELODEON/index.m3u8",
-      "category": "海外频道",
-      "host": "23.237.104.106",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:06Z"
-    },
-    {
-      "name": "HallmarkChannel",
-      "url": "http://23.237.104.106:8080/USA_HALLMARK/index.m3u8",
-      "category": "海外频道",
-      "host": "23.237.104.106",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:07Z"
-    },
-    {
-      "name": "HBO ZONE",
-      "url": "http://23.237.104.106:8080/USA_HBO_ZONE/tracks-v1a1/mono.m3u8",
-      "category": "海外频道",
-      "host": "23.237.104.106",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:07Z"
-    },
-    {
-      "name": "DisneyXD",
-      "url": "http://23.237.104.106:8080/USA_DISNEY_XD/index.m3u8",
-      "category": "海外频道",
-      "host": "23.237.104.106",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:07Z"
+      "last_checked": "2026-12-08T01:36:42Z"
     },
     {
       "name": "Dewan Rakyat",
@@ -1102,9 +1592,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 23,
+      "decisive_failures": 24,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:08Z"
+      "last_checked": "2026-12-08T01:36:43Z"
     },
     {
       "name": "Dewan Negara",
@@ -1116,79 +1606,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 23,
+      "decisive_failures": 24,
       "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:08Z"
-    },
-    {
-      "name": "DISNEY_XD",
-      "url": "http://23.237.104.106:8080/USA_DISNEY_XD/tracks-v1a1/mono.m3u8",
-      "category": "海外频道",
-      "host": "23.237.104.106",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:09Z"
-    },
-    {
-      "name": "DISNEY_JUNIOR",
-      "url": "http://23.237.104.106:8080/USA_DISNEY_JUNIOR/tracks-v1a1/mono.m3u8",
-      "category": "海外频道",
-      "host": "23.237.104.106",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:09Z"
-    },
-    {
-      "name": "CartoonNetwork",
-      "url": "http://23.237.104.106:8080/USA_CARTOON_NETWORK/index.m3u8",
-      "category": "海外频道",
-      "host": "23.237.104.106",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 14,
-      "removed_at": "2026-12-02T10:13:40Z",
-      "last_checked": "2026-12-06T19:48:10Z"
-    },
-    {
-      "name": "江阴新闻综合",
-      "url": "http://my1nas.dpdns.org:1234/955227979",
-      "category": "央视频道",
-      "host": "my1nas.dpdns.org",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-11-29T20:58:16Z",
-      "last_checked": "2026-12-06T19:48:10Z"
-    },
-    {
-      "name": "新动漫",
-      "url": "http://my1nas.dpdns.org:1234/961930269",
-      "category": "影视少儿",
-      "host": "my1nas.dpdns.org",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-11-29T20:58:16Z",
-      "last_checked": "2026-12-06T19:48:11Z"
+      "last_checked": "2026-12-08T01:36:43Z"
     },
     {
       "name": "大湾区卫视3",
@@ -1200,37 +1620,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 13,
+      "decisive_failures": 14,
       "removed_at": "2026-11-29T20:58:16Z",
-      "last_checked": "2026-12-06T19:48:11Z"
-    },
-    {
-      "name": "中学生",
-      "url": "http://my1nas.dpdns.org:1234/708869532",
-      "category": "央视频道",
-      "host": "my1nas.dpdns.org",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 12,
-      "removed_at": "2026-11-29T20:58:16Z",
-      "last_checked": "2026-12-06T19:48:11Z"
-    },
-    {
-      "name": "中国天气",
-      "url": "http://my1nas.dpdns.org:1234/959986621",
-      "category": "央视频道",
-      "host": "my1nas.dpdns.org",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 13,
-      "removed_at": "2026-11-29T20:58:16Z",
-      "last_checked": "2026-12-06T19:48:12Z"
+      "last_checked": "2026-12-08T01:41:01Z"
     },
     {
       "name": "NOW新闻台",
@@ -1242,9 +1634,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 10,
+      "decisive_failures": 11,
       "removed_at": "2026-11-29T20:58:16Z",
-      "last_checked": "2026-12-06T19:48:12Z"
+      "last_checked": "2026-12-08T01:36:44Z"
     },
     {
       "name": "CCTV-8K超高清",
@@ -1256,9 +1648,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 11,
+      "decisive_failures": 12,
       "removed_at": "2026-11-28T19:40:18Z",
-      "last_checked": "2026-12-06T19:48:12Z"
+      "last_checked": "2026-12-08T01:36:44Z"
     },
     {
       "name": "翡翠台4K(多音轨字幕)",
@@ -1270,9 +1662,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 12,
+      "decisive_failures": 13,
       "removed_at": "2026-11-27T20:45:06Z",
-      "last_checked": "2026-12-06T19:48:12Z"
+      "last_checked": "2026-12-08T01:36:44Z"
     },
     {
       "name": "邵氏武侠电影",
@@ -1284,9 +1676,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 13,
+      "decisive_failures": 14,
       "removed_at": "2026-11-26T21:30:25Z",
-      "last_checked": "2026-12-06T19:48:12Z"
+      "last_checked": "2026-12-08T01:36:44Z"
     },
     {
       "name": "江阴新闻综合",
@@ -1298,9 +1690,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 21,
+      "decisive_failures": 22,
       "removed_at": "2026-11-26T21:30:25Z",
-      "last_checked": "2026-12-06T19:48:13Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "新动漫",
@@ -1312,9 +1704,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 21,
+      "decisive_failures": 22,
       "removed_at": "2026-11-26T21:30:25Z",
-      "last_checked": "2026-12-06T19:48:14Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "成龙影院",
@@ -1326,9 +1718,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 13,
+      "decisive_failures": 14,
       "removed_at": "2026-11-26T21:30:25Z",
-      "last_checked": "2026-12-06T19:48:14Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "中国天气",
@@ -1340,9 +1732,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 21,
+      "decisive_failures": 22,
       "removed_at": "2026-11-26T21:30:25Z",
-      "last_checked": "2026-12-06T19:48:14Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "中学生",
@@ -1354,9 +1746,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 15,
+      "decisive_failures": 16,
       "removed_at": "2026-11-24T22:26:57Z",
-      "last_checked": "2026-12-06T19:48:15Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "中学生",
@@ -1368,9 +1760,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/json;charset=UTF-8；重定向 0 次",
-      "decisive_failures": 18,
+      "decisive_failures": 19,
       "removed_at": "2026-11-21T18:48:50Z",
-      "last_checked": "2026-12-06T19:48:15Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "CGTN E",
@@ -1382,9 +1774,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 18,
+      "decisive_failures": 19,
       "removed_at": "2026-11-21T18:48:50Z",
-      "last_checked": "2026-12-06T19:48:15Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "CGTN E",
@@ -1396,9 +1788,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 18,
+      "decisive_failures": 19,
       "removed_at": "2026-11-21T18:48:50Z",
-      "last_checked": "2026-12-06T19:48:16Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "CCTV-5HD",
@@ -1410,9 +1802,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 0 次",
-      "decisive_failures": 18,
+      "decisive_failures": 19,
       "removed_at": "2026-11-21T18:48:50Z",
-      "last_checked": "2026-12-06T19:48:16Z"
+      "last_checked": "2026-12-08T01:36:46Z"
     },
     {
       "name": "河源综合1",
@@ -1424,9 +1816,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html;charset=utf-8；重定向 0 次",
-      "decisive_failures": 30,
+      "decisive_failures": 31,
       "removed_at": "2026-11-20T20:11:54Z",
-      "last_checked": "2026-12-06T19:48:16Z"
+      "last_checked": "2026-12-08T01:36:45Z"
     },
     {
       "name": "河源公共1",
@@ -1438,9 +1830,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html;charset=utf-8；重定向 0 次",
-      "decisive_failures": 30,
+      "decisive_failures": 31,
       "removed_at": "2026-11-20T20:11:54Z",
-      "last_checked": "2026-12-06T19:48:16Z"
+      "last_checked": "2026-12-08T01:36:46Z"
     },
     {
       "name": "周润发",
@@ -1452,9 +1844,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 19,
+      "decisive_failures": 20,
       "removed_at": "2026-11-20T20:11:54Z",
-      "last_checked": "2026-12-06T19:48:18Z"
+      "last_checked": "2026-12-08T01:36:46Z"
     },
     {
       "name": "丰顺综合",
@@ -1466,23 +1858,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 19,
+      "decisive_failures": 20,
       "removed_at": "2026-11-20T20:11:54Z",
-      "last_checked": "2026-12-06T19:48:19Z"
-    },
-    {
-      "name": "CGTN E",
-      "url": "http://162.212.178.70:4642/bysid/7,239.106.0.7:49152",
-      "category": "央视频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 19,
-      "removed_at": "2026-11-20T20:11:53Z",
-      "last_checked": "2026-12-06T19:48:20Z"
+      "last_checked": "2026-12-08T01:36:46Z"
     },
     {
       "name": "BBC TWO",
@@ -1494,23 +1872,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=application/json；重定向 0 次",
-      "decisive_failures": 19,
+      "decisive_failures": 20,
       "removed_at": "2026-11-20T20:11:53Z",
-      "last_checked": "2026-12-06T19:48:21Z"
-    },
-    {
-      "name": "2026功夫 女足",
-      "url": "https://v.fengbao11.com/video/gongfunvzu/618845436188/index.m3u8",
-      "category": "影视少儿",
-      "host": "v.fengbao11.com",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 19,
-      "removed_at": "2026-11-20T20:11:53Z",
-      "last_checked": "2026-12-06T19:48:21Z"
+      "last_checked": "2026-12-08T01:36:46Z"
     },
     {
       "name": "1",
@@ -1522,37 +1886,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 19,
+      "decisive_failures": 20,
       "removed_at": "2026-11-20T20:11:53Z",
-      "last_checked": "2026-12-06T19:48:21Z"
-    },
-    {
-      "name": "CGTN",
-      "url": "http://162.212.178.70:4642/bysid/2,239.106.0.2:49152",
-      "category": "央视频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 24,
-      "removed_at": "2026-11-19T20:21:26Z",
-      "last_checked": "2026-12-06T19:48:21Z"
-    },
-    {
-      "name": "CCTV 4N",
-      "url": "http://162.212.178.70:4642/bysid/1,239.106.0.1:49152",
-      "category": "央视频道",
-      "host": "162.212.178.70",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt",
-      "source_line": 3,
-      "failure_class": "hard",
-      "http_status": 404,
-      "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 24,
-      "removed_at": "2026-11-19T20:21:26Z",
-      "last_checked": "2026-12-06T19:48:23Z"
+      "last_checked": "2026-12-08T01:36:47Z"
     },
     {
       "name": "TheWeatherNetworkCA",
@@ -1564,9 +1900,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 22,
+      "decisive_failures": 23,
       "removed_at": "2026-11-17T20:58:01Z",
-      "last_checked": "2026-12-06T19:48:24Z"
+      "last_checked": "2026-12-08T01:41:01Z"
     },
     {
       "name": "海峡卫视",
@@ -1578,9 +1914,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 28,
+      "decisive_failures": 29,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:24Z"
+      "last_checked": "2026-12-08T01:41:01Z"
     },
     {
       "name": "康巴卫视",
@@ -1592,9 +1928,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 28,
+      "decisive_failures": 29,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:24Z"
+      "last_checked": "2026-12-08T01:41:01Z"
     },
     {
       "name": "厦门卫视",
@@ -1606,9 +1942,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 28,
+      "decisive_failures": 29,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:24Z"
+      "last_checked": "2026-12-08T01:41:01Z"
     },
     {
       "name": "东方卫视",
@@ -1620,9 +1956,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 28,
+      "decisive_failures": 29,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:24Z"
+      "last_checked": "2026-12-08T01:41:01Z"
     },
     {
       "name": "上海卫视4K",
@@ -1634,9 +1970,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 28,
+      "decisive_failures": 29,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:25Z"
+      "last_checked": "2026-12-08T01:41:01Z"
     },
     {
       "name": "Young Hollywood",
@@ -1648,9 +1984,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:25Z"
+      "last_checked": "2026-12-08T01:41:01Z"
     },
     {
       "name": "TraceUrbanUK",
@@ -1662,9 +1998,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:25Z"
+      "last_checked": "2026-12-08T01:41:02Z"
     },
     {
       "name": "TVB越南台",
@@ -1676,9 +2012,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:26Z"
+      "last_checked": "2026-12-08T01:41:02Z"
     },
     {
       "name": "TVB翡翠劇集台",
@@ -1690,9 +2026,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:26Z"
+      "last_checked": "2026-12-08T01:41:03Z"
     },
     {
       "name": "TVB無綫新聞台",
@@ -1704,9 +2040,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:26Z"
+      "last_checked": "2026-12-08T01:41:03Z"
     },
     {
       "name": "TVB1",
@@ -1718,9 +2054,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:26Z"
+      "last_checked": "2026-12-08T01:41:03Z"
     },
     {
       "name": "Pet Club TV",
@@ -1732,9 +2068,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:27Z"
+      "last_checked": "2026-12-08T01:41:03Z"
     },
     {
       "name": "Home & Shopping (720p)",
@@ -1746,9 +2082,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:27Z"
+      "last_checked": "2026-12-08T01:41:04Z"
     },
     {
       "name": "France24EnglishFR",
@@ -1760,9 +2096,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "FRANCE NEWS(EN)",
@@ -1774,9 +2110,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 2 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "FOX 5",
@@ -1788,9 +2124,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "CourtTV",
@@ -1802,9 +2138,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "CNN MONEY",
@@ -1815,10 +2151,10 @@
       "source_line": 3,
       "failure_class": "hard",
       "http_status": 200,
-      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 1 次",
-      "decisive_failures": 25,
+      "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "CNN EN ESPAÑOL",
@@ -1830,9 +2166,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 25,
+      "decisive_failures": 26,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "CCTV4K",
@@ -1844,9 +2180,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 28,
+      "decisive_failures": 29,
       "removed_at": "2026-11-15T04:16:19Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "🔄经典老歌[刷新就是新内容]",
@@ -1858,9 +2194,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 44,
+      "decisive_failures": 45,
       "removed_at": "2026-11-10T19:58:20Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "cctv5p",
@@ -1872,9 +2208,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 1 次",
-      "decisive_failures": 30,
+      "decisive_failures": 31,
       "removed_at": "2026-11-10T19:58:20Z",
-      "last_checked": "2026-12-06T19:48:28Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "cctv5hd",
@@ -1886,9 +2222,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 1 次",
-      "decisive_failures": 30,
+      "decisive_failures": 31,
       "removed_at": "2026-11-10T19:58:20Z",
-      "last_checked": "2026-12-06T19:48:29Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "cctv16hd",
@@ -1900,9 +2236,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=text/html; charset=UTF-8；重定向 1 次",
-      "decisive_failures": 30,
+      "decisive_failures": 31,
       "removed_at": "2026-11-10T19:58:20Z",
-      "last_checked": "2026-12-06T19:48:29Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "FOX NEW",
@@ -1914,9 +2250,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 30,
+      "decisive_failures": 31,
       "removed_at": "2026-11-10T19:58:20Z",
-      "last_checked": "2026-12-06T19:48:29Z"
+      "last_checked": "2026-12-08T01:41:06Z"
     },
     {
       "name": "CGTN",
@@ -1928,9 +2264,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 30,
+      "decisive_failures": 31,
       "removed_at": "2026-11-10T19:58:20Z",
-      "last_checked": "2026-12-06T19:48:29Z"
+      "last_checked": "2026-12-08T01:41:07Z"
     },
     {
       "name": "CCTV 4N",
@@ -1942,9 +2278,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 30,
+      "decisive_failures": 31,
       "removed_at": "2026-11-10T19:58:20Z",
-      "last_checked": "2026-12-06T19:48:29Z"
+      "last_checked": "2026-12-08T01:41:07Z"
     },
     {
       "name": "CGTN",
@@ -1956,9 +2292,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 33,
+      "decisive_failures": 34,
       "removed_at": "2026-11-07T18:05:23Z",
-      "last_checked": "2026-12-06T19:48:29Z"
+      "last_checked": "2026-12-08T01:41:07Z"
     },
     {
       "name": "CCTV 4N",
@@ -1970,9 +2306,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html; charset=utf-8；重定向 0 次",
-      "decisive_failures": 33,
+      "decisive_failures": 34,
       "removed_at": "2026-11-07T18:05:23Z",
-      "last_checked": "2026-12-06T19:48:29Z"
+      "last_checked": "2026-12-08T01:41:07Z"
     },
     {
       "name": "翡翠台",
@@ -1984,9 +2320,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/x-mpegURL；重定向 0 次",
-      "decisive_failures": 36,
+      "decisive_failures": 37,
       "removed_at": "2026-11-04T19:57:00Z",
-      "last_checked": "2026-12-06T19:48:31Z"
+      "last_checked": "2026-12-08T01:41:08Z"
     },
     {
       "name": "🔄美女展示20[刷新就是新内容]",
@@ -1998,9 +2334,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 41,
+      "decisive_failures": 42,
       "removed_at": "2026-10-31T17:42:37Z",
-      "last_checked": "2026-12-06T19:48:31Z"
+      "last_checked": "2026-12-08T01:41:08Z"
     },
     {
       "name": "CBC TORONTO",
@@ -2012,9 +2348,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 43,
+      "decisive_failures": 44,
       "removed_at": "2026-10-29T18:29:06Z",
-      "last_checked": "2026-12-06T19:48:32Z"
+      "last_checked": "2026-12-08T01:41:08Z"
     },
     {
       "name": "QVC UK",
@@ -2026,9 +2362,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=application/x-mpegURL；重定向 0 次",
-      "decisive_failures": 45,
+      "decisive_failures": 46,
       "removed_at": "2026-10-27T18:01:34Z",
-      "last_checked": "2026-12-06T19:48:32Z"
+      "last_checked": "2026-12-08T01:41:08Z"
     },
     {
       "name": "浙江卫视4K",
@@ -2040,9 +2376,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=application/x-mpegURL；重定向 0 次",
-      "decisive_failures": 52,
+      "decisive_failures": 53,
       "removed_at": "2026-10-23T16:55:36Z",
-      "last_checked": "2026-12-06T19:48:32Z"
+      "last_checked": "2026-12-08T01:41:09Z"
     },
     {
       "name": "东莞生活资讯",
@@ -2054,9 +2390,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 52,
+      "decisive_failures": 53,
       "removed_at": "2026-10-23T16:55:36Z",
-      "last_checked": "2026-12-06T19:48:34Z"
+      "last_checked": "2026-12-08T01:41:10Z"
     },
     {
       "name": "邵氏电影",
@@ -2068,9 +2404,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 53,
+      "decisive_failures": 54,
       "removed_at": "2026-10-22T23:13:19Z",
-      "last_checked": "2026-12-06T19:48:34Z"
+      "last_checked": "2026-12-08T01:41:11Z"
     },
     {
       "name": "邵氏武侠",
@@ -2082,9 +2418,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 53,
+      "decisive_failures": 54,
       "removed_at": "2026-10-22T23:13:19Z",
-      "last_checked": "2026-12-06T19:48:34Z"
+      "last_checked": "2026-12-08T01:41:11Z"
     },
     {
       "name": "邵氏喜剧",
@@ -2096,9 +2432,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 53,
+      "decisive_failures": 54,
       "removed_at": "2026-10-22T23:13:19Z",
-      "last_checked": "2026-12-06T19:48:35Z"
+      "last_checked": "2026-12-08T01:41:11Z"
     },
     {
       "name": "邵氏动作",
@@ -2110,9 +2446,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 53,
+      "decisive_failures": 54,
       "removed_at": "2026-10-22T23:13:19Z",
-      "last_checked": "2026-12-06T19:48:36Z"
+      "last_checked": "2026-12-08T01:41:12Z"
     },
     {
       "name": "MBC Andong (안동 MBC) (360p) [Not 24/7]",
@@ -2124,9 +2460,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 53,
+      "decisive_failures": 54,
       "removed_at": "2026-10-22T23:13:19Z",
-      "last_checked": "2026-12-06T19:48:38Z"
+      "last_checked": "2026-12-08T01:41:12Z"
     },
     {
       "name": "神探狄仁杰第一部",
@@ -2138,9 +2474,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 1 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:38Z"
+      "last_checked": "2026-12-08T01:41:13Z"
     },
     {
       "name": "深圳龙岗",
@@ -2152,9 +2488,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:39Z"
+      "last_checked": "2026-12-08T01:41:14Z"
     },
     {
       "name": "云浮综合",
@@ -2166,9 +2502,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=application/x-mpegURL；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:41Z"
+      "last_checked": "2026-12-08T01:41:15Z"
     },
     {
       "name": "云浮文旅",
@@ -2180,9 +2516,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=application/x-mpegURL；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:41Z"
+      "last_checked": "2026-12-08T01:41:17Z"
     },
     {
       "name": "东莞生活资讯",
@@ -2194,9 +2530,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:43Z"
+      "last_checked": "2026-12-08T01:41:18Z"
     },
     {
       "name": "PBS KET2",
@@ -2208,9 +2544,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:44Z"
+      "last_checked": "2026-12-08T01:41:19Z"
     },
     {
       "name": "PBS KET World",
@@ -2222,9 +2558,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:44Z"
+      "last_checked": "2026-12-08T01:41:19Z"
     },
     {
       "name": "PBS KET Louisville KY (WKMJ-TV)",
@@ -2236,9 +2572,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:45Z"
+      "last_checked": "2026-12-08T01:41:19Z"
     },
     {
       "name": "KBS世界",
@@ -2250,9 +2586,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=未知；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:45Z"
+      "last_checked": "2026-12-08T01:41:20Z"
     },
     {
       "name": "FIFA WC 3",
@@ -2264,9 +2600,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:45Z"
+      "last_checked": "2026-12-08T01:41:20Z"
     },
     {
       "name": "FIFA WC 2",
@@ -2278,9 +2614,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:46Z"
+      "last_checked": "2026-12-08T01:41:20Z"
     },
     {
       "name": "FIFA WC 1",
@@ -2292,9 +2628,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:47Z"
+      "last_checked": "2026-12-08T01:41:20Z"
     },
     {
       "name": "CBC Comedy",
@@ -2306,9 +2642,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=application/json；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:47Z"
+      "last_checked": "2026-12-08T01:41:21Z"
     },
     {
       "name": "BFIFA WC 1",
@@ -2320,9 +2656,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:48Z"
+      "last_checked": "2026-12-08T01:41:22Z"
     },
     {
       "name": "BBC EARTH",
@@ -2334,9 +2670,9 @@
       "failure_class": "hard",
       "http_status": 200,
       "evidence": "HTTP 200；UA=Mozilla；Content-Type=application/vnd.apple.mpegurl；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:48Z"
+      "last_checked": "2026-12-08T01:41:22Z"
     },
     {
       "name": "-汕尾生活",
@@ -2348,9 +2684,9 @@
       "failure_class": "hard",
       "http_status": 404,
       "evidence": "HTTP 404；尝试 5 次；Content-Type=text/html；重定向 0 次",
-      "decisive_failures": 55,
+      "decisive_failures": 56,
       "removed_at": "2026-10-22T19:16:33Z",
-      "last_checked": "2026-12-06T19:48:49Z"
+      "last_checked": "2026-12-08T01:41:23Z"
     }
   ]
 }
