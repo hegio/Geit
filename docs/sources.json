@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-18T00:17:43Z",
+  "updated": "2026-12-08T06:00:41Z",
   "repository": "hegio/Geit",
   "branch": "main",
   "count": 3,
@@ -11,10 +11,10 @@
       "status": "reachable",
       "http_status": 200,
       "content_type": "text/plain; charset=utf-8",
-      "bytes": 795266,
+      "bytes": 794422,
       "sites": 0,
       "lives": 0,
-      "channels": 9099,
+      "channels": 9002,
       "detail": ""
     },
     {
@@ -24,11 +24,11 @@
       "status": "reachable",
       "http_status": 200,
       "content_type": "text/plain; charset=utf-8",
-      "bytes": 11120,
-      "sites": 26,
-      "lives": 11,
+      "bytes": 11600,
+      "sites": 27,
+      "lives": 12,
       "channels": 0,
-      "detail": "存在含真实凭据的直播项，已跳过"
+      "detail": "存在含真实凭据的站点，已跳过"
     },
     {
       "source": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",

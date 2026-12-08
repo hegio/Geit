@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-18T00:17:43Z",
+  "updated": "2026-12-08T06:00:41Z",
   "summary": {
     "sources": 3,
-    "sites": 26,
-    "lives": 11,
-    "channels": 10215
+    "sites": 27,
+    "lives": 12,
+    "channels": 10099
   },
   "items": [
     {
@@ -21,7 +21,7 @@
       "url": "https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg",
       "status": "reachable",
       "http_status": 200,
-      "detail": "存在含真实凭据的直播项，已跳过"
+      "detail": "存在含真实凭据的站点，已跳过"
     },
     {
       "kind": "source",
@@ -137,6 +137,14 @@
     },
     {
       "kind": "site",
+      "name": "👖MV",
+      "url": "https://jsnz.pages.dev/f/192d420e.py",
+      "status": "requires_app",
+      "http_status": "",
+      "detail": "需要影视 App 和对应 spider 解析，HTTP 检查不能证明可播放"
+    },
+    {
+      "kind": "site",
       "name": "👖4k",
       "url": "https://jsnz.pages.dev/f/af676592.py",
       "status": "requires_app",
@@ -226,7 +234,7 @@
     {
       "kind": "site",
       "name": "👖戏曲",
-      "url": "https://iduo.us.ci/gt/leevi0709/one/main/js/drpy2.min.js",
+      "url": "https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js/drpy2.min.js",
       "status": "requires_app",
       "http_status": "",
       "detail": "需要影视 App 和对应 spider 解析，HTTP 检查不能证明可播放"
@@ -323,6 +331,14 @@
       "kind": "live",
       "name": "👖裤佬TikTok直播",
       "url": "https://tiktok.445569.xyz/live.m3u",
+      "status": "unverified",
+      "http_status": "",
+      "detail": "播放能力需由 check_health.py 或影视 App 实测"
+    },
+    {
+      "kind": "live",
+      "name": "🍿咪咕TV直播",
+      "url": "http://8.137.121.66:20241",
       "status": "unverified",
       "http_status": "",
       "detail": "播放能力需由 check_health.py 或影视 App 实测"

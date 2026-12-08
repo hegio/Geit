@@ -1,35 +1,485 @@
 {
-  "updated": "2026-11-18T00:17:43Z",
+  "updated": "2026-12-08T06:00:41Z",
   "policy": {
     "unresolved_action": "仅报告，保留在 merged.m3u，不自动删除或猜测归类",
     "rules_file": "tvbox/channel_rules.json",
     "private_groups": "私密频道/JAV 保留来源原分组"
   },
   "summary": {
-    "channels": 6807,
-    "classified": 6767,
-    "pending_review": 40,
+    "channels": 7063,
+    "classified": 6993,
+    "pending_review": 70,
     "categories": {
       "音乐点播": 339,
       "音乐频道": 88,
-      "港澳台": 387,
-      "卫视频道": 104,
-      "地方频道": 273,
-      "影视少儿": 419,
-      "体育频道": 53,
-      "央视频道": 229,
-      "运营商/内网": 117,
-      "海外频道": 283,
-      "教育纪实": 23,
-      "综合直播": 25,
-      "影视轮播": 1183,
-      "私密频道_169169": 717,
-      "私密频道2_169169": 1596,
-      "JAV點播_169169": 931,
-      "待人工确认": 40
+      "港澳台": 604,
+      "卫视频道": 112,
+      "地方频道": 276,
+      "影视少儿": 447,
+      "体育频道": 59,
+      "央视频道": 223,
+      "运营商/内网": 106,
+      "海外频道": 282,
+      "待人工确认": 70,
+      "教育纪实": 25,
+      "影视轮播": 1184,
+      "综合直播": 3,
+      "私密频道_169169": 716,
+      "私密频道2_169169": 1598,
+      "JAV點播_169169": 931
     }
   },
   "pending": [
+    {
+      "channel_key": "inews互動新闻台",
+      "name": "iNews 互動新闻台",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "j2",
+      "name": "J 2",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "珍珠台",
+      "name": "珍珠台",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "rhk32",
+      "name": "RHK 32",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "八大第一gtvfirst",
+      "name": "八大第一 GTV First",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "八大综合gtvmetro",
+      "name": "八大综合 GTV Metro",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "hollywoodmovies",
+      "name": "Hollywood Movies",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "大爱1台",
+      "name": "大爱1台",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "axntaiwan",
+      "name": "AXN Taiwan",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "靖天国际台",
+      "name": "靖天国际台",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "dwdeutsch",
+      "name": "DW (Deutsch)",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "好消息2",
+      "name": "好消息 2",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "大爱2台",
+      "name": "大爱2台",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "亚洲美食",
+      "name": "亚洲美食",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "亚洲旅游tlcasia",
+      "name": "亚洲旅游 TLC Asia",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "阿里郎arirang",
+      "name": "阿里郎 Arirang",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "博斯运动1",
+      "name": "博斯运动 1",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "博斯运动2",
+      "name": "博斯运动 2",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "龙华洋片lunghuawestern",
+      "name": "龙华洋片 Lunghua Western",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "博斯无限",
+      "name": "博斯无限",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "mtvlive",
+      "name": "MTV Live",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "eyetv旅游",
+      "name": "EYETV 旅游",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "华艺中文台",
+      "name": "华艺中文台",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "探索频道",
+      "name": "探索频道",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "动物星球",
+      "name": "动物星球",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "壹新闻",
+      "name": "壹新闻",
+      "category": "待人工确认",
+      "groups_raw": [
+        "斯玛特"
+      ],
+      "source_sections": [
+        "斯玛特"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "国学",
+      "name": "国学",
+      "category": "待人工确认",
+      "groups_raw": [
+        "北京银河"
+      ],
+      "source_sections": [
+        "北京银河"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "家庭理财",
+      "name": "家庭理财",
+      "category": "待人工确认",
+      "groups_raw": [
+        "北京银河"
+      ],
+      "source_sections": [
+        "北京银河"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "中华美食",
+      "name": "中华美食",
+      "category": "待人工确认",
+      "groups_raw": [
+        "北京银河"
+      ],
+      "source_sections": [
+        "北京银河"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
+    {
+      "channel_key": "brtvi生活",
+      "name": "BRTV i生活",
+      "category": "待人工确认",
+      "groups_raw": [
+        "北京银河"
+      ],
+      "source_sections": [
+        "北京银河"
+      ],
+      "sources": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/fafa002/yf2025/refs/heads/main/yiyifafa.txt"
+      ],
+      "line_count": 1
+    },
     {
       "channel_key": "1",
       "name": "1",
