@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:58:46Z",
+  "updated": "2026-12-12T05:04:10Z",
   "policy": {
     "fail_streak_limit": 3,
     "scope": "仅统计 geit-fish 中的 live 直播源；频道抽样轮转，不参与计数",
