@@ -130,48 +130,60 @@
       "api": "http://jiduo.3116598.xyz/PHP/pkty.php"
     },
     {
-      "key": "20",
+      "key": "19",
       "name": "👖Emby",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/696546f2.js"
     },
     {
-      "key": "21",
+      "key": "20",
       "name": "👖FM",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/cec31b11.py"
     },
     {
-      "key": "22",
+      "key": "21",
       "name": "👖API",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/cf616b2f.py"
     },
     {
-      "key": "23",
+      "key": "22",
       "name": "👖少儿",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/6b9e7fca.js"
     },
     {
-      "key": "24",
+      "key": "23",
       "name": "👖听书",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/d44dd2cf.py"
     },
     {
-      "key": "25",
+      "key": "24",
       "name": "👖有声",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/e126d1e4.py"
     },
     {
-      "key": "26",
+      "key": "25",
       "name": "👖戏曲",
       "type": 3,
       "api": "https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js/drpy2.min.js",
       "changeable": 0,
       "ext": "https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js1/%E5%88%86%E4%BA%ABxq.js"
+    },
+    {
+      "key": "26",
+      "name": "👖课堂",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7921d29.py"
+    },
+    {
+      "key": "27",
+      "name": "👖广东",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/06370ddf.py"
     },
     {
       "key": "测试专用",
@@ -180,10 +192,32 @@
       "api": "https://jsnz.pages.dev/f/e7124867.py"
     },
     {
+      "key": "py-06370ddf",
+      "name": "06370ddf",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/hegio/Geit/main/py/06370ddf.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
       "key": "py-192d420e",
       "name": "192d420e",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/hegio/Geit/main/py/192d420e.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "py-261c1664-0fb8d1d184",
+      "name": "261c1664-0fb8d1d184",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/hegio/Geit/main/py/261c1664-0fb8d1d184.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -239,6 +273,17 @@
       "name": "29b94aff-2dcaa90766",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/hegio/Geit/main/py/29b94aff-2dcaa90766.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "py-29b94aff-795ebb767d",
+      "name": "29b94aff-795ebb767d",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/hegio/Geit/main/py/29b94aff-795ebb767d.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -719,6 +764,17 @@
       "playerType": 2
     },
     {
+      "key": "py-e7124867-2d862f9934",
+      "name": "e7124867-2d862f9934",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/hegio/Geit/main/py/e7124867-2d862f9934.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
       "key": "py-e7124867-5c474ade16",
       "name": "e7124867-5c474ade16",
       "type": 3,
@@ -789,6 +845,17 @@
       "name": "eded33cf",
       "type": 3,
       "api": "https://ghfast.top/https://raw.githubusercontent.com/hegio/Geit/main/py/eded33cf.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 1,
+      "playerType": 2
+    },
+    {
+      "key": "py-f7921d29",
+      "name": "f7921d29",
+      "type": 3,
+      "api": "https://ghfast.top/https://raw.githubusercontent.com/hegio/Geit/main/py/f7921d29.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
@@ -2474,7 +2541,7 @@
     {
       "name": "👖裤佬虎牙直播",
       "type": 0,
-      "url": "https://yahu.445569.xyz/live.m3u",
+      "url": "https://hhhy.445569.xyz/live.m3u",
       "source": "https://gh-proxy.com/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg"
     },
     {
@@ -2511,12 +2578,6 @@
       "name": "👖裤佬TikTok直播",
       "type": 0,
       "url": "https://tiktok.445569.xyz/live.m3u",
-      "source": "https://gh-proxy.com/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg"
-    },
-    {
-      "name": "🍿咪咕TV直播",
-      "type": 0,
-      "url": "http://8.137.121.66:20241",
       "source": "https://gh-proxy.com/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg"
     },
     {

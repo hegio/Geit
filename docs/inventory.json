@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-08T06:00:41Z",
+  "updated": "2026-12-20T15:03:35Z",
   "summary": {
-    "sources": 3,
-    "sites": 27,
-    "lives": 12,
-    "channels": 10099
+    "sources": 4,
+    "sites": 29,
+    "lives": 11,
+    "channels": 16560
   },
   "items": [
     {
@@ -21,12 +21,20 @@
       "url": "https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/refs/heads/Jsnzkpg/Jsnzkpg",
       "status": "reachable",
       "http_status": 200,
-      "detail": "存在含真实凭据的站点，已跳过"
+      "detail": "存在含真实凭据的直播项，已跳过"
     },
     {
       "kind": "source",
       "name": "https://gh-proxy.org/https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
       "url": "https://raw.githubusercontent.com/cm851228/mytxt/267415aa49140e4ba61c5d4c5dea2c4787e2fd06/2027update.txt",
+      "status": "reachable",
+      "http_status": 200,
+      "detail": ""
+    },
+    {
+      "kind": "source",
+      "name": "https://gh-proxy.org/https://raw.githubusercontent.com/tianze889/dstvupn/refs/heads/main/tvupan.txt",
+      "url": "https://raw.githubusercontent.com/tianze889/dstvupn/refs/heads/main/tvupan.txt",
       "status": "reachable",
       "http_status": 200,
       "detail": ""
@@ -241,6 +249,22 @@
     },
     {
       "kind": "site",
+      "name": "👖课堂",
+      "url": "https://jsnz.pages.dev/f/f7921d29.py",
+      "status": "requires_app",
+      "http_status": "",
+      "detail": "需要影视 App 和对应 spider 解析，HTTP 检查不能证明可播放"
+    },
+    {
+      "kind": "site",
+      "name": "👖广东",
+      "url": "https://jsnz.pages.dev/f/06370ddf.py",
+      "status": "requires_app",
+      "http_status": "",
+      "detail": "需要影视 App 和对应 spider 解析，HTTP 检查不能证明可播放"
+    },
+    {
+      "kind": "site",
       "name": "📌测试",
       "url": "https://jsnz.pages.dev/f/e7124867.py",
       "status": "requires_app",
@@ -282,7 +306,7 @@
     {
       "kind": "live",
       "name": "👖裤佬虎牙直播",
-      "url": "https://yahu.445569.xyz/live.m3u",
+      "url": "https://hhhy.445569.xyz/live.m3u",
       "status": "unverified",
       "http_status": "",
       "detail": "播放能力需由 check_health.py 或影视 App 实测"
@@ -331,14 +355,6 @@
       "kind": "live",
       "name": "👖裤佬TikTok直播",
       "url": "https://tiktok.445569.xyz/live.m3u",
-      "status": "unverified",
-      "http_status": "",
-      "detail": "播放能力需由 check_health.py 或影视 App 实测"
-    },
-    {
-      "kind": "live",
-      "name": "🍿咪咕TV直播",
-      "url": "http://8.137.121.66:20241",
       "status": "unverified",
       "http_status": "",
       "detail": "播放能力需由 check_health.py 或影视 App 实测"
