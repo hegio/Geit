@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-20T03:04:05Z",
-  "mode": "auto",
+  "updated": "2026-12-20T17:26:28Z",
+  "mode": "cloud",
   "safety": "AI 只生成分类建议和错误解释；不参与失效判定、不修改 merged.m3u、不写入 removable.json、不接收含凭据的完整 URL。",
   "inputs": {
-    "pending_channels": 70,
+    "pending_channels": 120,
     "failure_clusters": 30,
     "removable": {
       "flagged": 0,
@@ -21,7 +21,6 @@
   },
   "status": "unavailable",
   "errors": [
-    "cloud: HTTP Error 402: Payment Required",
-    "local-strata: <urlopen error [Errno -2] Name or service not known>"
+    "cloudbase: CloudBase 模型 JSON 被 maxTokens 截断"
   ]
 }
